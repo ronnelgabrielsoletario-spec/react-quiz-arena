@@ -16,7 +16,7 @@ P6: B, because React runs the effect cleanup when the Timer component unmounts.
 P7: B, because two intervals may be running at the same time without proper cleanup.
 P8: B, because each custom hook call has its own state even if they use the same localStorage key.
 P9: C, because React StrictMode may run rendering and memo calculations twice during development.
-P10:
+P10: B, because the difficulty context value is null, so accessing .difficulty causes an error when the page refreshes.
 
 ## Part C · Bug hunt
 For each bug: what you saw, why it happened, and how you fixed it.
