@@ -9,7 +9,7 @@ a wrong prediction with a correct explanation of what really happened still earn
 
 P1: B, because React StrictMode runs useEffect twice during development.
 P2: B, because the file does not exist, so fetch returns a 404 error.
-P3:
+P3: A, because the action type does not match the reducer, so the game state will not update.
 P4:
 P5:
 P6:
