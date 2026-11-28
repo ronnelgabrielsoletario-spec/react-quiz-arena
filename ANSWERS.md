@@ -37,4 +37,8 @@ Why: All five updates used the same state snapshot.
 Fix: Used a functional updater setXp((x) => x + 1) to get the latest state for each update.
 
 Bug 4:
+What I saw: A new badge did not appear immediately after clicking Earn a badge.
+Why: I used push(), which mutated the existing array instead of creating a new array.
+Fix: Used the spread operator to create a new array when updating badges.
+
 Bug 5:
