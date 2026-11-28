@@ -42,3 +42,6 @@ Why: I used push(), which mutated the existing array instead of creating a new a
 Fix: Used the spread operator to create a new array when updating badges.
 
 Bug 5:
+What I saw: A lone 0 appeared under the buttons before earning a badge.
+Why: The expression badges.length && returned 0 when there were no badges, and React rendered it.
+Fix: Changed badges.length && to badges.length > 0 && to prevent the 0 from appearing.
