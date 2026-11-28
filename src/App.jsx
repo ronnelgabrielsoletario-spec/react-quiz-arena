@@ -9,6 +9,8 @@ import Question from './components/Question.jsx'
 import Progress from './components/Progress.jsx'
 import FinishScreen from './components/FinishScreen.jsx'
 import Timer from './components/Timer.jsx'
+import PlayerCard from './bughunt/PlayerCard.jsx'   // with the other imports
+<PlayerCard />                                      // on the line after <Header />
 
 
 
@@ -55,10 +57,10 @@ function handleSave(name, points) {
           )}
           {status === 'ready' && (
             <StartScreen
-             count={questions.length}
-              scores={scores}
-              dispatch={dispatch}
-            />
+  questions={state.questions}
+  scores={scores}
+  dispatch={dispatch}
+/>
             )}
           {status === 'active' && (
             <>
