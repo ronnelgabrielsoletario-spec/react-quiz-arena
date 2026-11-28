@@ -15,7 +15,7 @@ P5: B, because the Next button is not rendered yet when the click handler tries 
 P6: B, because React runs the effect cleanup when the Timer component unmounts.
 P7: B, because two intervals may be running at the same time without proper cleanup.
 P8: B, because each custom hook call has its own state even if they use the same localStorage key.
-P9:
+P9: C, because React StrictMode may run rendering and memo calculations twice during development.
 P10:
 
 ## Part C · Bug hunt
