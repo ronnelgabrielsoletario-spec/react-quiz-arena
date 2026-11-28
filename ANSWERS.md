@@ -11,9 +11,9 @@ P1: B, because React StrictMode runs useEffect twice during development.
 P2: B, because the file does not exist, so fetch returns a 404 error.
 P3: A, because the action type does not match the reducer, so the game state will not update.
 P4: A, because I selected the wrong answer. The selected option should turn red, the correct answer green, and the other options fade.
-P5:
-P6:
-P7:
+P5: B, because the Next button is not rendered yet when the click handler tries to focus it.
+P8: B, because React runs the effect cleanup when the Timer component unmounts.
+P7: B, because two intervals may be running at the same time without proper cleanup.
 P8:
 P9:
 P10:
