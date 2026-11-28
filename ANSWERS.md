@@ -22,7 +22,19 @@ P10: B, because the difficulty context value is null, so accessing .difficulty c
 For each bug: what you saw, why it happened, and how you fixed it.
 
 Bug 1:
+What I saw: The page was blank and the Console showed "Too many re-renders."
+Why: I called the function inside onClick, causing it to execute during rendering.
+Fix: Changed onClick={giveBonus()} to onClick={giveBonus}.
+
 Bug 2:
+What I saw: The name input lost focus after every letter.
+Why: NameField was created inside PlayerCard, so React treated it as a new component on every render.
+Fix: Moved NameField outside PlayerCard and passed name and setName as props.
+
 Bug 3:
+What I saw: Clicking Bonus +5 XP only added 1 XP.
+Why: All five updates used the same state snapshot.
+Fix: Used a functional updater setXp((x) => x + 1) to get the latest state for each update.
+
 Bug 4:
 Bug 5:
